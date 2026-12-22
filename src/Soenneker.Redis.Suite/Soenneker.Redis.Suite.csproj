@@ -41,7 +41,7 @@
         <None Include="..\..\README.md" Pack="true" PackagePath="\" />
         <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
         <None Include="..\..\icon.png" Pack="true" PackagePath="\" />
-        <PackageReference Include="Soenneker.Redis.Lock" Version="11.0.3050" />
-        <PackageReference Include="Soenneker.Redis.Util.Server" Version="11.0.3314" />
+        <PackageReference Include="Soenneker.Redis.Lock" Version="11.0.3051" />
+        <PackageReference Include="Soenneker.Redis.Util.Server" Version="11.0.3315" />
     </ItemGroup>
 </Project>
